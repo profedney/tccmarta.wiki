@@ -35,3 +35,12 @@ Componentes do grupo:
 Tema do TCC:
 
 Sistema de controle de vendas e dados
+
+## Grupo:v3 Family 
+Componentes do grupo:
+
+* Kaique Dos Santos Pontes
+
+Tema do TCC:
+
+indefinido
