@@ -12,7 +12,8 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Indefinido dos cria
+Uso da informática na educação
+
 
 ## Grupo: mililitros
 
