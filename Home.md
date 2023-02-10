@@ -33,5 +33,4 @@ Componentes do grupo:
 
 Tema do TCC:
 
-A decidir
-
+Sistema de controle de vendas e dados
