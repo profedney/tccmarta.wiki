@@ -12,8 +12,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Uso da informática na educação
-
+Indefinido dos cria
 
 ## Grupo: mililitros
 
@@ -21,6 +20,7 @@ Componentes do grupo:
 
 * Lucas Cavalcante Da Silva
 * Marcos Roberto Coutinho Silva
+* Rafael Pavani
 
 Tema do TCC:
 
