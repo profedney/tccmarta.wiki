@@ -7,9 +7,7 @@
 Componentes do grupo:
 
 * Felipe Soares Silva
-* Rafael Pavani
 * Marcos André
-* Wendel Nunes
 * Victor Baccon
 
 Tema do TCC:
