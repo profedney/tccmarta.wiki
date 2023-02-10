@@ -1,6 +1,6 @@
 # Lista de Grupos do TCC da Escola Marta
 
-## Grupo1
+## Grupo: The winners
 
 Componentes do grupo:
 
