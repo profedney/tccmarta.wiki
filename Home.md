@@ -12,3 +12,17 @@ Tema do TCC:
 
 Criação de rede de internet Interplanetária
 
+## Grupo: Os Crias
+
+Componentes do grupo:
+
+* Felipe Soares Silva
+* Rafael Pavani
+* Marcos André
+* Wendel Nunes
+* Victor Baccon
+
+Tema do TCC:
+
+Indefinido dos cria
+
