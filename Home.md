@@ -34,7 +34,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Sistema de controle de vendas e dados
+Automação de uma casa
 
 ## Grupo:v3 Family 
 Componentes do grupo:
