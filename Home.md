@@ -36,6 +36,10 @@ Tema do TCC:
 
 Sistema para controle de estacionamento
 
+Link:
+
+https://docs.google.com/document/d/1Z6KbwNWHLdiBNDKDEcvb6VdbnObqdU02/edit?usp=sharing&ouid=100899174816354374246&rtpof=true&sd=true
+
 ## Grupo:v3 Family 
 Componentes do grupo:
 
