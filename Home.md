@@ -34,7 +34,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Sistema web para controle de vendas e dados
+Sistema para controle de estacionamento
 
 ## Grupo:v3 Family 
 Componentes do grupo:
