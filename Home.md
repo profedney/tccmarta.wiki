@@ -61,5 +61,5 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Uso da tecnologia na educação
+Criação de portal de notícias
 
