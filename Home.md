@@ -67,4 +67,4 @@ Tema do TCC:
 
 Criação de portal de notícias
 
-
+https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
