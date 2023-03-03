@@ -26,7 +26,7 @@ Tema do TCC:
 
 Criação de rede de internet Interplanetária
 
-## Grupo: suricato
+## Grupo: TECHATLAS
 
 Componentes do grupo:
 
