@@ -48,8 +48,7 @@ indefinido
 ## Grupo:g3
 Componentes do grupo:
 
-*Ramon Ferreira dos Santos
-*Vitor araujo  
+*Ramon Ferreira dos Santos 
 Tema do TCC:
 
 indefinido
