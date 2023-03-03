@@ -12,7 +12,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Indefinido dos cria
+Sistema web para controle de uma biblioteca
 
 ## Grupo: mililitros
 
