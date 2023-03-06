@@ -62,3 +62,15 @@ Tema do TCC:
 Criação de portal de notícias
 
 https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
+
+
+## Grupo:coxinha games 
+Componentes do grupo:
+
+*Ruan leite de sousa 
+*Vinicius canato bulhoes 
+*Fernando correa moraes 
+
+Tema do TCC:Como funciona o PHP e suas ultilidades 
+https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
+
