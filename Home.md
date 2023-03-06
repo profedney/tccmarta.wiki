@@ -52,9 +52,6 @@ indefinido
 
 
 
-
-indefinido
-
 ## Grupo:g4
 Componentes do grupo:
 
