@@ -76,7 +76,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 ## Grupo: Coisa de nerd
 
-*Gabriela, Eduardo, Felipe Alexandre
+* Gabriela, Eduardo, Felipe Alexandre
 
 * Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
 https://docs.google.com/document/d/1Dw7d5_UzY0wOBaG-rOGlkmzEgvRCirlOy5JAiKb50nI/edit?usp=sharing
