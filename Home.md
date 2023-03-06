@@ -74,3 +74,9 @@ Componentes do grupo:
 Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
+## Grupo: Coisa de nerd
+
+* Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
+https://docs.google.com/document/d/1Dw7d5_UzY0wOBaG-rOGlkmzEgvRCirlOy5JAiKb50nI/edit?usp=sharing
+
+
