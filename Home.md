@@ -44,15 +44,12 @@ https://docs.google.com/document/d/1Z6KbwNWHLdiBNDKDEcvb6VdbnObqdU02/edit?usp=sh
 Componentes do grupo:
 
 * Kaique Dos Santos Pontes
+* Ramon Ferreira dos Santos Alencar 
 
 Tema do TCC:
 
 indefinido
 
-## Grupo:g3
-Componentes do grupo:
-
-*Ramon Ferreira dos Santos 
 
 Tema do TCC:
 
