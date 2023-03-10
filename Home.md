@@ -47,10 +47,10 @@ Componentes do grupo:
 * Kaique Dos Santos Pontes
 * Ramon Ferreira dos Santos Alencar 
 
-Tema do TCC:file:https://docs.google.com/document/d/1wmOZ2nFD8CfbvOQ47tsTnb97gSXl8kdgRScFy9z5zDQ/edit
-
+Tema do TCC:
 indefinido
 
+https://docs.google.com/document/d/1wmOZ2nFD8CfbvOQ47tsTnb97gSXl8kdgRScFy9z5zDQ/edit
 
 
 ## Grupo:g4
