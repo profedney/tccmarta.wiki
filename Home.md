@@ -47,7 +47,7 @@ Componentes do grupo:
 * Kaique Dos Santos Pontes
 * Ramon Ferreira dos Santos Alencar 
 
-Tema do TCC:
+Tema do TCC:file:///C:/Users/RamonFerreiraDosSant/Downloads/Documento%20sem%20t%C3%ADtulo.pdf
 
 indefinido
 
