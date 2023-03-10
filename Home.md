@@ -50,7 +50,7 @@ Componentes do grupo:
 Tema do TCC:
 indefinido
 
-https://docs.google.com/document/d/1wmOZ2nFD8CfbvOQ47tsTnb97gSXl8kdgRScFy9z5zDQ/edit
+Link:https://docs.google.com/document/d/1wmOZ2nFD8CfbvOQ47tsTnb97gSXl8kdgRScFy9z5zDQ/edit
 
 
 ## Grupo:g4
