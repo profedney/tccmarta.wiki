@@ -9,11 +9,11 @@ Componentes do grupo:
 * Felipe Soares Silva
 * Marcos André
 * Victor Baccon
-
+* Wendell Nunes
 Tema do TCC:
 
 Sistema web para controle de uma biblioteca
-trabalho escrito:https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269460sp_aluno_educacao_sp_gov_br/EdWWQL_UCh9Bo5GIeXkt_gMB_pAWRpSJuTZUAOoXAWeZ9Q?e=i8Lpkf
+trabalho escrito:https://docs.google.com/document/d/1iUGT_zQaPOH8iIy1NFvQ-2N-CrwPhHmWDXlPuZzS2Jo/edit?usp=sharing
 
 ## Grupo: mililitros
 
