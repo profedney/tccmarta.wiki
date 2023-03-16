@@ -42,6 +42,10 @@ Link:
 
 https://docs.google.com/document/d/1Z6KbwNWHLdiBNDKDEcvb6VdbnObqdU02/edit?usp=sharing&ouid=100899174816354374246&rtpof=true&sd=true
 
+Planejamento:
+
+https://docs.google.com/document/d/1U3Ntbjou1041kPpLYOV8C_bY-qv9NgTRNvRR-Bfx1X8/edit
+
 ## Grupo:v3 Family 
 Componentes do grupo:
 
