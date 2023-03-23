@@ -24,7 +24,7 @@ Componentes do grupo:
 * Marcos Roberto Coutinho Silva
 * Rafael Pavani
 
-Tema do TCC:https://docs.google.com/document/d/1JNjI29QJIe72hl6NdxMVGqmln6DuQI1m/edit?usp=sharing&ouid=108569741602490835796&rtpof=true&sd=true
+Tema do TCC:https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
 
 gerenciamento de estoque
 
