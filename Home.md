@@ -52,11 +52,10 @@ Componentes do grupo:
 * Kaique Dos Santos Pontes
 * Ramon Ferreira dos Santos Alencar 
 
-Tema do TCC:
-indefinido
+Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
+E INSTALAÇÃO DE SERVIDOR LINUX
 
-Link:https://docs.google.com/document/d/1wmOZ2nFD8CfbvOQ47tsTnb97gSXl8kdgRScFy9z5zDQ/edit
-
+Link:https://docs.google.com/document/d/1CnyqBNs1ZkHn7-HKoah2RW8IMnIMFV0B/edit?usp=sharing&ouid=101210058301003366878&rtpof=true&sd=true
 
 ## Grupo:g4
 Componentes do grupo:
