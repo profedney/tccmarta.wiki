@@ -36,17 +36,13 @@ Componentes do grupo:
 
 * Alisson Evangelista Damasceno
 
-Tema do TCC:
+* Tema do TCC:
 
 Sistema para controle de estacionamento
 
-Link:
+* Link: https://docs.google.com/document/d/1Z6KbwNWHLdiBNDKDEcvb6VdbnObqdU02/edit?usp=sharing&ouid=100899174816354374246&rtpof=true&sd=true
 
-https://docs.google.com/document/d/1Z6KbwNWHLdiBNDKDEcvb6VdbnObqdU02/edit?usp=sharing&ouid=100899174816354374246&rtpof=true&sd=true
-
-Planejamento:
-
-https://docs.google.com/document/d/1U3Ntbjou1041kPpLYOV8C_bY-qv9NgTRNvRR-Bfx1X8/edit
+* Planejamento: https://docs.google.com/document/d/1U3Ntbjou1041kPpLYOV8C_bY-qv9NgTRNvRR-Bfx1X8/edit
 
 ## Grupo:v3 Family 
 Componentes do grupo:
@@ -54,7 +50,7 @@ Componentes do grupo:
 * Kaique Dos Santos Pontes
 * Ramon Ferreira dos Santos Alencar 
 
-Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
+* Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
 E INSTALAÇÃO DE SERVIDOR LINUX
 
 Link:https://docs.google.com/document/d/1CnyqBNs1ZkHn7-HKoah2RW8IMnIMFV0B/edit?usp=sharing&ouid=101210058301003366878&rtpof=true&sd=true
@@ -62,25 +58,23 @@ Link:https://docs.google.com/document/d/1CnyqBNs1ZkHn7-HKoah2RW8IMnIMFV0B/edit?u
 ## Grupo:g4
 Componentes do grupo:
 
-*Taís Oliveira França
+* Taís Oliveira França
 
-*Mickael Diogo
-## ## 
-Tema do TCC:
-
+* Mickael Diogo
+* Tema do TCC:
 Criação de portal de notícias
 
-https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
+* https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
 ## Grupo:coxinha games 
 Componentes do grupo:
 
-*Ruan leite de sousa 
-*Vinicius canato bulhoes 
-*Fernando correa moraes 
+* Ruan leite de sousa 
+* Vinicius canato bulhoes 
+* Fernando correa moraes 
 
-Tema do TCC:Como funciona o PHP e suas ultilidades 
+* Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
 ## Grupo: Coisa de nerd
