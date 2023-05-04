@@ -57,7 +57,7 @@ Componentes do grupo:
 * Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
 E INSTALAÇÃO DE SERVIDOR LINUX
 
-Link[::https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit#heading=h.gjdgxs
+Link[:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit#heading=h.gjdgxs
 ## Grupo:g4
 Componentes do grupo:
 
