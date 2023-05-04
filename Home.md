@@ -46,6 +46,8 @@ Sistema para controle de estacionamento
 
 * Site : https://test124578.000webhostapp.com/TCC/
 
+- 04/05/2023  - Continuação da parte prática
+
 ## Grupo:v3 Family 
 Componentes do grupo:
 
