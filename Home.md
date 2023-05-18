@@ -11,7 +11,7 @@ Componentes do grupo:
 * Victor Baccon
 * Wendell Nunes
 
-Tema do TCC:
+Tema do TCC: Biblioteca Digital
 
 link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e77ef476262FF8C/tcc
 
