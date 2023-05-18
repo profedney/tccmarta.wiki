@@ -58,7 +58,6 @@ Sistema para controle de estacionamento
 Componentes do grupo:
 
 * Kaique Dos Santos Pontes
-* Ramon Ferreira dos Santos Alencar 
 
 * Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
 E INSTALAÇÃO DE SERVIDOR LINUX
