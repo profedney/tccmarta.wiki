@@ -74,7 +74,8 @@ Componentes do grupo:
 * Tema do TCC:
 Criação de portal de notícias
 
-* https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
+* kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
+* link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
 ## Grupo:Tropa do calvo 
