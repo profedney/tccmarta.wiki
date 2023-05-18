@@ -95,6 +95,9 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 * Felipe Alexandre
 * Ramon Ferreira
 
+Trello ( Andamento )
+https://trello.com/b/0b9UtgcY/tcc-umbrella
+
 * Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
 https://docs.google.com/document/d/1Dw7d5_UzY0wOBaG-rOGlkmzEgvRCirlOy5JAiKb50nI/edit?usp=sharing
 
