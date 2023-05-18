@@ -64,7 +64,7 @@ E INSTALAÇÃO DE SERVIDOR LINUX
 
 Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit#heading=h.gjdgxs
 
-## grupo: 
+## grupo: news now
 
 Componentes do grupo:
 
