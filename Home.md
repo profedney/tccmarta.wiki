@@ -77,7 +77,7 @@ Criação de portal de notícias
 * https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
-## Grupo:coxinha games 
+## Grupo:Tropa do calvo 
 Componentes do grupo:
 
 * Ruan leite de sousa 
