@@ -96,7 +96,6 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 * Ramon Ferreira
 
 * Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
-* Um jogo feito pelo Renpy. ( em fase de roteiro )
 https://docs.google.com/document/d/1Dw7d5_UzY0wOBaG-rOGlkmzEgvRCirlOy5JAiKb50nI/edit?usp=sharing
 
-
+* Um jogo feito pelo Renpy. ( em fase de roteiro )
