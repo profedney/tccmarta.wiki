@@ -16,9 +16,9 @@ Tema do TCC: Biblioteca Digital
 link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e77ef476262FF8C/tcc
 
 Sistema web para controle de uma biblioteca trabalho:
-[trabalho escrito:[https://docs.google.com/document/d/1iUGT_zQaPOH8iIy1NFvQ-2N-CrwPhHmWDXlPuZzS2Jo/edit?usp=sharing
+[trabalho escrito:[[https://docs.google.com/document/d/1iUGT_zQaPOH8iIy1NFvQ-2N-CrwPhHmWDXlPuZzS2Jo/edit?usp=sharing
 trabalho escrito:https://seducsp-my.sharepoint.com/:w:/g/personal/00001092269460sp_aluno_educacao_sp_gov_br/EUdUIvfUm5tOp34y2pSyl2YBIVIP6yMGhNY1Ec_wEe8NlA?e=GZVN5u](https://1drv.ms/w/s!Ajn3uw-eH_mkg1H2REsvV4cLfqRJ?e=9BqkZW)](https://1drv.ms/w/s!Ajn3uw-eH_mkg2pZiutADAfKo4-5?e=AXZpIO)
-
+](https://1drv.ms/w/s!Ajn3uw-eH_mkg2pZiutADAfKo4-5?e=jegquV)
 ## Grupo: mililitros
 
 Componentes do grupo:
