@@ -99,6 +99,5 @@ Trello ( Andamento )
 https://trello.com/b/0b9UtgcY/tcc-umbrella
 
 * Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
-https://docs.google.com/document/d/1Dw7d5_UzY0wOBaG-rOGlkmzEgvRCirlOy5JAiKb50nI/edit?usp=sharing
-
+*https://docs.google.com/document/d/1vaD7KW0ToNSDl4wejNxu8Oyp7DhvWg7QW8gnfU147Vg/edit#
 * Um jogo feito pelo Renpy. ( em fase de roteiro )
