@@ -29,9 +29,9 @@ Componentes do grupo:
 Tema do TCC:
 adega on line
 
-repositorio: https://github.com/coutinhoou/adega-tcc
-link: https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
-link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
+*repositorio: https://github.com/coutinhoou/adega-tcc
+*link: https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
+*link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
 
 ## Grupo: TECHATLAS
 
