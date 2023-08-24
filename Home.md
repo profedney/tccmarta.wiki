@@ -17,7 +17,6 @@ link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e7
 
 Sistema web para controle de uma biblioteca trabalho:
 https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
-
 ## Grupo: mililitros
 
 Componentes do grupo:
