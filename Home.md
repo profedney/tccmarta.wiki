@@ -3,6 +3,7 @@
 
 
 ## Grupo 1: Os Crias
+6 - data 08/11/2023 - Quarta-Feira
 
 Componentes do grupo:
 
@@ -58,6 +59,7 @@ Sistema para controle de estacionamento
  * Kanban : https://trello.com/invite/b/U6Sk9YIY/ATTI9e6f09fcdc7eeeb3c3275e532c041ddcC8A604B3/tcc
 
 ## Grupo 4 :v3 Family 
+7 - data 08/11/2023 - Quarta-Feira
 Componentes do grupo:
 
 * Kaique Dos Santos Pontes
