@@ -37,6 +37,7 @@ adega on line
 * link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
 
 ## Grupo 3: TECHATLAS
+4 - data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
