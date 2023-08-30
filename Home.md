@@ -90,6 +90,7 @@ Componentes do grupo:
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
 ## Grupo 7: Umbrella 
+data 07/11/2023 - Terça Feira
 
 * Gabriela Balbino
 * Eduardo Marques
