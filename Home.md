@@ -20,7 +20,7 @@ https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
 
 
 ## Grupo 2: mililitros
-data 07/11/2023 - Terça Feira
+3 - data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
@@ -68,7 +68,7 @@ E INSTALAÇÃO DE SERVIDOR LINUX
 Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
 
 ## grupo 5 : news now
-data 07/11/2023 - Terça Feira
+2 - data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
@@ -93,7 +93,7 @@ Componentes do grupo:
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
 ## Grupo 7: Umbrella 
-data 07/11/2023 - Terça Feira
+1 - data 07/11/2023 - Terça Feira
 
 * Gabriela Balbino
 * Eduardo Marques
