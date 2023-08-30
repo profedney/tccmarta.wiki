@@ -83,6 +83,7 @@ Criação de portal de notícias
 
 
 ## Grupo 6 :Tropa do calvo 
+5 - data 08/11/2023 - Quarta-Feira
 Componentes do grupo:
 
 * Ruan leite de sousa 
