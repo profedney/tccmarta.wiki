@@ -66,6 +66,7 @@ E INSTALAÇÃO DE SERVIDOR LINUX
 Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
 
 ## grupo 5 : news now
+data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
