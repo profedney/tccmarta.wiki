@@ -2,7 +2,7 @@
 
 
 
-## Grupo: Os Crias
+## Grupo 1: Os Crias
 
 Componentes do grupo:
 
@@ -17,7 +17,9 @@ link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e7
 
 Sistema web para controle de uma biblioteca trabalho:
 https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
-## Grupo: mililitros
+
+
+## Grupo 2: mililitros
 
 Componentes do grupo:
 
@@ -33,7 +35,7 @@ adega on line
 * link: https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
 * link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
 
-## Grupo: TECHATLAS
+## Grupo 3: TECHATLAS
 
 Componentes do grupo:
 
@@ -53,7 +55,7 @@ Sistema para controle de estacionamento
 
  * Kanban : https://trello.com/invite/b/U6Sk9YIY/ATTI9e6f09fcdc7eeeb3c3275e532c041ddcC8A604B3/tcc
 
-## Grupo:v3 Family 
+## Grupo 4 :v3 Family 
 Componentes do grupo:
 
 * Kaique Dos Santos Pontes
@@ -63,7 +65,7 @@ E INSTALAÇÃO DE SERVIDOR LINUX
 
 Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
 
-## grupo: news now
+## grupo 5 : news now
 
 Componentes do grupo:
 
@@ -77,7 +79,7 @@ Criação de portal de notícias
 * link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
-## Grupo:Tropa do calvo 
+## Grupo 6 :Tropa do calvo 
 Componentes do grupo:
 
 * Ruan leite de sousa 
@@ -87,7 +89,7 @@ Componentes do grupo:
 * Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
-## Grupo: Umbrella 
+## Grupo 7: Umbrella 
 
 * Gabriela Balbino
 * Eduardo Marques
