@@ -77,6 +77,9 @@ Componentes do grupo:
 * Taís Oliveira França
 
 * Mickael Diogo
+
+* Izabella Oliveira Miranda
+
 * Tema do TCC:
 Criação de portal de notícias
 
