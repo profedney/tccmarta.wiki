@@ -1,7 +1,7 @@
 # Lista de Grupos do TCC da Escola Marta
 
-## Grupo 7: Umbrella 
-1 - data 07/11/2023 - Terça Feira
+## Grupo 1: Umbrella 
+data 07/11/2023 - Terça Feira
 
 * Gabriela Balbino
 * Eduardo Marques
@@ -16,8 +16,8 @@ https://trello.com/b/0b9UtgcY/tcc-umbrella
 * Um jogo feito pelo Renpy. ( em fase de roteiro )
 
 
-## grupo 5 : news now
-2 - data 07/11/2023 - Terça Feira
+## grupo 2 : news now
+data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
@@ -34,8 +34,8 @@ Criação de portal de notícias
 * link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
-## Grupo 2: mililitros
-3 - data 07/11/2023 - Terça Feira
+## Grupo 3: mililitros
+data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
@@ -51,8 +51,8 @@ adega on line
 * link: https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
 * link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
 
-## Grupo 3: TECHATLAS
-4 - data 07/11/2023 - Terça Feira
+## Grupo 4: TECHATLAS
+data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
@@ -74,8 +74,8 @@ Sistema para controle de estacionamento
 
 
 
-## Grupo 6 :Tropa do calvo 
-5 - data 08/11/2023 - Quarta-Feira
+## Grupo 5 :Tropa do calvo 
+data 08/11/2023 - Quarta-Feira
 Componentes do grupo:
 
 * Ruan leite de sousa 
@@ -87,8 +87,8 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 
 
-## Grupo 1: Os Crias
-6 - data 08/11/2023 - Quarta-Feira
+## Grupo 6: Os Crias
+data 08/11/2023 - Quarta-Feira
 
 Componentes do grupo:
 
@@ -106,8 +106,8 @@ https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
 
 
 
-## Grupo 4 :v3 Family 
-7 - data 08/11/2023 - Quarta-Feira
+## Grupo 7 :v3 Family 
+data 08/11/2023 - Quarta-Feira
 Componentes do grupo:
 
 * Kaique Dos Santos Pontes
