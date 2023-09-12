@@ -1,6 +1,19 @@
 # Lista de Grupos do TCC da Escola Marta
 
+## Grupo 7: Umbrella 
+1 - data 07/11/2023 - Terça Feira
 
+* Gabriela Balbino
+* Eduardo Marques
+* Felipe Alexandre
+* Ramon Ferreira
+
+Trello ( Andamento )
+https://trello.com/b/0b9UtgcY/tcc-umbrella
+
+* Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
+*https://docs.google.com/document/d/1vaD7KW0ToNSDl4wejNxu8Oyp7DhvWg7QW8gnfU147Vg/edit#
+* Um jogo feito pelo Renpy. ( em fase de roteiro )
 
 ## Grupo 1: Os Crias
 6 - data 08/11/2023 - Quarta-Feira
@@ -98,17 +111,4 @@ Componentes do grupo:
 * Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
-## Grupo 7: Umbrella 
-1 - data 07/11/2023 - Terça Feira
 
-* Gabriela Balbino
-* Eduardo Marques
-* Felipe Alexandre
-* Ramon Ferreira
-
-Trello ( Andamento )
-https://trello.com/b/0b9UtgcY/tcc-umbrella
-
-* Tema TCC: Desenvolvimento de Sistemas educativos e inclusivos: Quais são as alavancas da mudança.
-*https://docs.google.com/document/d/1vaD7KW0ToNSDl4wejNxu8Oyp7DhvWg7QW8gnfU147Vg/edit#
-* Um jogo feito pelo Renpy. ( em fase de roteiro )
