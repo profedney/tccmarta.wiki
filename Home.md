@@ -15,22 +15,23 @@ https://trello.com/b/0b9UtgcY/tcc-umbrella
 *https://docs.google.com/document/d/1vaD7KW0ToNSDl4wejNxu8Oyp7DhvWg7QW8gnfU147Vg/edit#
 * Um jogo feito pelo Renpy. ( em fase de roteiro )
 
-## Grupo 1: Os Crias
-6 - data 08/11/2023 - Quarta-Feira
+
+## grupo 5 : news now
+2 - data 07/11/2023 - Terça Feira
 
 Componentes do grupo:
 
-* Felipe Soares Silva
-* Marcos André
-* Victor Baccon
-* Wendell Nunes
+* Taís Oliveira França
 
-Tema do TCC: Biblioteca Digital
+* Mickael Diogo
 
-link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e77ef476262FF8C/tcc
+* Izabella Oliveira Miranda
 
-Sistema web para controle de uma biblioteca trabalho:
-https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
+* Tema do TCC:
+Criação de portal de notícias
+
+* kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
+* link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
 ## Grupo 2: mililitros
@@ -71,33 +72,6 @@ Sistema para controle de estacionamento
 
  * Kanban : https://trello.com/invite/b/U6Sk9YIY/ATTI9e6f09fcdc7eeeb3c3275e532c041ddcC8A604B3/tcc
 
-## Grupo 4 :v3 Family 
-7 - data 08/11/2023 - Quarta-Feira
-Componentes do grupo:
-
-* Kaique Dos Santos Pontes
-
-* Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
-E INSTALAÇÃO DE SERVIDOR LINUX
-
-Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
-
-## grupo 5 : news now
-2 - data 07/11/2023 - Terça Feira
-
-Componentes do grupo:
-
-* Taís Oliveira França
-
-* Mickael Diogo
-
-* Izabella Oliveira Miranda
-
-* Tema do TCC:
-Criação de portal de notícias
-
-* kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
-* link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
 
 
 ## Grupo 6 :Tropa do calvo 
@@ -110,5 +84,42 @@ Componentes do grupo:
 
 * Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
+
+
+
+## Grupo 1: Os Crias
+6 - data 08/11/2023 - Quarta-Feira
+
+Componentes do grupo:
+
+* Felipe Soares Silva
+* Marcos André
+* Victor Baccon
+* Wendell Nunes
+
+Tema do TCC: Biblioteca Digital
+
+link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e77ef476262FF8C/tcc
+
+Sistema web para controle de uma biblioteca trabalho:
+https://1drv.ms/w/s!Ajn3uw-eH_mkhGkcKDP7B9kEQTWa?e=UhjmQn
+
+
+
+## Grupo 4 :v3 Family 
+7 - data 08/11/2023 - Quarta-Feira
+Componentes do grupo:
+
+* Kaique Dos Santos Pontes
+
+* Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
+E INSTALAÇÃO DE SERVIDOR LINUX
+
+Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
+
+
+
+
+
 
 
