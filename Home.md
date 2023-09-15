@@ -40,7 +40,6 @@ data 07/11/2023 - Terça Feira
 Componentes do grupo:
 
 * Lucas Cavalcante Da Silva
-* Marcos Roberto Coutinho Silva
 * Rafael Pavani
 
 Tema do TCC:
