@@ -68,7 +68,7 @@ Componentes do grupo:
 
 * Site : https://test124578.000webhostapp.com/TCC/
 
-Repositório do site :
+* Repositório do site :
 https://github.com/AlissonED/site-tcc-xampp
 
 - 04/05/2023  - Continuação da parte prática
