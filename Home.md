@@ -23,7 +23,7 @@ Componentes do grupo:
 
 * Taís Oliveira França
 
-* Mickael Diogo
+* Mickael Sousa
 
 * Izabella Oliveira Miranda
 
