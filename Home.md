@@ -25,7 +25,8 @@ Componentes do grupo:
 
 * Mickael Sousa
 
-* Izabella Oliveira Miranda
+* Izabella Oliveira 
+
 
 * Tema do TCC:
 Criação de portal de notícias
