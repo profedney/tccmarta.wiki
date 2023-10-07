@@ -105,7 +105,7 @@ Tema do TCC: Biblioteca Digital
 link trello:https://trello.com/invite/b/k0N0Iber/ATTIcb43614970d5d4a936b63b637e77ef476262FF8C/tcc
 
 Sistema web para controle de uma biblioteca trabalho:
-https://1drv.ms/w/s!Ajn3uw-eH_mkhU9pVDiDFEDFooF6?e=fQMjHs]
+https://1drv.ms/w/s!Ajn3uw-eH_mkiX07NRg6eZWG09yM?e=cZctV6
 
 Repositório de código:https://github.com/notehg/Repositorio--TCC__Versions  
 
