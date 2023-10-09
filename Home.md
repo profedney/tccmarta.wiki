@@ -45,9 +45,9 @@ Componentes do grupo:
 * Rafael Pavani
 
 Tema do TCC:
-adega on line
+Site de Tutoriais
 
-* repositorio: https://github.com/coutinhoou/atualiza-o-do-tcc
+* repositorio: https://github.com/Zhunteer2/MeAjudaAi
 * trello: https://trello.com/b/8NEg6sn3/tcc
 * link: https://docs.google.com/document/d/1pwQ9iuNBdatTldxang7Vc3JT1-uXm_Q33k38ydm4ork/edit?usp=sharing
 * link2: https://seducsp-my.sharepoint.com/:w:/g/personal/00001080752985sp_aluno_educacao_sp_gov_br/EVPIAfU329xMs1Bh0bR4Sf8BxbWjxVjucyuWNZEe3EbHQw?e=RVYxpp
