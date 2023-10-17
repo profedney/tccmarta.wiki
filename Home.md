@@ -45,7 +45,8 @@ Componentes do grupo:
 * Rafael Pavani
 
 Tema do TCC:
-Site de Tutoriais
+Site de tutoriais para tarefas e manutenções domésticas
+
 
 * repositorio: https://github.com/Zhunteer2/MeAjudaAi
 * trello: https://trello.com/b/8NEg6sn3/tcc
