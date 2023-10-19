@@ -33,7 +33,7 @@ Componentes do grupo:
 Criação de portal de notícias
 
 * kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
-* link doc: https://docs.google.com/document/d/1hzUhg-ZM35NR6rb8dW5d1QIPl2VgqoqN/edit?usp=sharing&ouid=117741622134198795204&rtpof=true&sd=true
+* link doc: https://docs.google.com/document/d/1_pbsPd7vcg-Q2iiFBlfR_hQpv9PsGYdR/edit?usp=sharing&ouid=103542512185100792493&rtpof=true&sd=true
 * link site: https://taimicknewsnow.wordpress.com
 ## Grupo 3: mililitros
 data 07/11/2023 - Terça Feira
