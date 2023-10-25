@@ -1,8 +1,8 @@
 # Lista de Grupos do TCC da Escola Marta
 
 ## Grupo 1: Umbrella 
-data 22/11/2023 - Quarta Feira
-horário: 8h30min
+* data 22/11/2023 - Quarta Feira
+* horário: 8h30min
 
 * Gabriela Balbino
 * Eduardo Marques
@@ -19,8 +19,8 @@ https://trello.com/b/0b9UtgcY/tcc-umbrella
 
 
 ## grupo 2 : news now
-data 22/11/2023 - Quarta Feira
-horário: 9h10min
+* data 22/11/2023 - Quarta Feira
+* horário: 9h10min
 
 Componentes do grupo:
 
@@ -40,8 +40,8 @@ Criação de portal de notícias
 
 
 ## Grupo 3: mililitros
-data 22/11/2023 - Quarta Feira
-horário: 10h
+* data 22/11/2023 - Quarta Feira
+* horário: 10h
 
 
 Componentes do grupo:
@@ -58,8 +58,8 @@ Site de tutoriais para tarefas e manutenções domésticas
 
 
 ## Grupo 4: TECHATLAS
-data 22/11/2023 - Quarta Feira
-horário: 11h10min
+* data 22/11/2023 - Quarta Feira
+* horário: 11h10min
 
 
 Componentes do grupo:
@@ -86,8 +86,8 @@ https://github.com/AlissonED/site-tcc-xampp
 
 
 ## Grupo 5 :Tropa do calvo 
-data 23/11/2023 - Quinta-Feira
-horário: 8h30min
+* data 23/11/2023 - Quinta-Feira
+* horário: 8h30min
 
 Componentes do grupo:
 
@@ -101,8 +101,8 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 
 ## Grupo 6: Os Crias
-data 23/11/2023 - Quinta-Feira
-horário: 9h10min
+* data 23/11/2023 - Quinta-Feira
+* horário: 9h10min
 
 Componentes do grupo:
 
@@ -122,8 +122,8 @@ Repositório de código:https://github.com/notehg/Repositorio--TCC__Versions
 
 
 ## Grupo 7 :v3 Family 
-data 23/11/2023 - Quinta-Feira
-horário: 10h
+* data 23/11/2023 - Quinta-Feira
+* horário: 10h
 
 * Kaique Dos Santos Pontes
 
