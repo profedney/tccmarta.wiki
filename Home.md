@@ -127,12 +127,14 @@ Repositório de código:https://github.com/notehg/Repositorio--TCC__Versions
 * data 23/11/2023 - Quinta-Feira
 * horário: 10h
 
+Autor:
+
 * Kaique Dos Santos Pontes
 
-* Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
+Tema do TCC:INSTALAÇÃO DE MÁQUINA VIRTUAL (VIRTUALBOX)
 E INSTALAÇÃO DE SERVIDOR LINUX
 
-Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
+* Link:https://docs.google.com/document/d/1RGfBipNwt56aUvP-VEqi9nuC0PGYJi7R982qvlYKvRo/edit?usp=sharing
 
 
 
