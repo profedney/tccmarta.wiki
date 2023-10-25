@@ -4,6 +4,8 @@
 * data 22/11/2023 - Quarta Feira
 * horário: 8h30min
 
+Autores:
+
 * Gabriela Balbino
 * Eduardo Marques
 * Felipe Alexandre
