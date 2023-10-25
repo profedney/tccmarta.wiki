@@ -86,7 +86,9 @@ https://github.com/AlissonED/site-tcc-xampp
 
 
 ## Grupo 5 :Tropa do calvo 
-data 08/11/2023 - Quarta-Feira
+data 23/11/2023 - Quinta-Feira
+horário: 8h30min
+
 Componentes do grupo:
 
 * Ruan leite de sousa 
@@ -99,7 +101,8 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao
 
 
 ## Grupo 6: Os Crias
-data 08/11/2023 - Quarta-Feira
+data 23/11/2023 - Quinta-Feira
+horário: 9h10min
 
 Componentes do grupo:
 
@@ -119,8 +122,8 @@ Repositório de código:https://github.com/notehg/Repositorio--TCC__Versions
 
 
 ## Grupo 7 :v3 Family 
-data 08/11/2023 - Quarta-Feira
-Componentes do grupo:
+data 23/11/2023 - Quinta-Feira
+horário: 10h
 
 * Kaique Dos Santos Pontes
 
