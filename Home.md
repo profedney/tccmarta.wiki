@@ -1,7 +1,8 @@
 # Lista de Grupos do TCC da Escola Marta
 
 ## Grupo 1: Umbrella 
-data 07/11/2023 - Terça Feira
+data 22/11/2023 - Quarta Feira
+horário: 8h30min
 
 * Gabriela Balbino
 * Eduardo Marques
@@ -18,7 +19,8 @@ https://trello.com/b/0b9UtgcY/tcc-umbrella
 
 
 ## grupo 2 : news now
-data 07/11/2023 - Terça Feira
+data 22/11/2023 - Quarta Feira
+horário: 9h10min
 
 Componentes do grupo:
 
@@ -35,8 +37,12 @@ Criação de portal de notícias
 * kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
 * link doc: https://docs.google.com/document/d/1xNX2hkKB0NctYgUcCbpeFpOi6y62VAHi/edit?usp=drivesdk&ouid=109716311863196939572&rtpof=true&sd=true
 * link site: https://taimicknewsnow.wordpress.com
+
+
 ## Grupo 3: mililitros
-data 07/11/2023 - Terça Feira
+data 22/11/2023 - Quarta Feira
+horário: 10h
+
 
 Componentes do grupo:
 
@@ -52,7 +58,9 @@ Site de tutoriais para tarefas e manutenções domésticas
 
 
 ## Grupo 4: TECHATLAS
-data 07/11/2023 - Terça Feira
+data 22/11/2023 - Quarta Feira
+horário: 11h10min
+
 
 Componentes do grupo:
 
