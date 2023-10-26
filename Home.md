@@ -56,8 +56,7 @@ Site de tutoriais para tarefas e manutenções domésticas
 
 
 * repositorio: https://github.com/Zhunteer2/MeAjudaAi
-* trello: https://trello.com/b/8NEg6sn3/tcc
-
+* Trabalho escrito: https://docs.google.com/document/d/1O9EsyIB43yeoeTz4lVlINncRUUiUvfBF/edit?usp=drive_link&ouid=117048835058130997159&rtpof=true&sd=true
 
 ## Grupo 4: TECHATLAS
 * data 22/11/2023 - Quarta Feira
