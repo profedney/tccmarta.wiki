@@ -49,7 +49,7 @@ Criação de portal de notícias
 Componentes do grupo:
 
 * Lucas Cavalcante Da Silva
-* Rafael Pavani
+* Rafael Pavani de Souza Silva
 
 Tema do TCC:
 Site de tutoriais para tarefas e manutenções domésticas
