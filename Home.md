@@ -86,7 +86,7 @@ https://github.com/AlissonED/site-tcc-xampp
 
 
 
-## Grupo 5 :Tropa do calvo 
+## Grupo 5 :TPC
 * data 23/11/2023 - Quinta-Feira
 * horário: 8h30min
 
@@ -99,6 +99,8 @@ Componentes do grupo:
 * Tema do TCC:Como funciona o PHP e suas ultilidades 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001096870721sp_aluno_educacao_sp_gov_br/ERi3NK5i58tNml-XcWGUhEsBHR8aK7bxmJ9wLUMUJkWa-Q?e=VEE8gd
 
+
+* Site do TCC: https://documentosruan.000webhostapp.com/Tcc/login.php
 
 
 ## Grupo 6: Os Crias
