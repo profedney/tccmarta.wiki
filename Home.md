@@ -86,7 +86,7 @@ https://github.com/AlissonED/site-tcc-xampp
 
 
 
-## Grupo 5 :TPC
+## Grupo 5 :TDC
 * data 23/11/2023 - Quinta-Feira
 * horário: 8h30min
 
