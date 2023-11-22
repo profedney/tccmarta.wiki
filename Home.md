@@ -32,6 +32,7 @@ Componentes do grupo:
 
 * Izabella Oliveira 
 
+* Lucas Cavalcante 
 
 * Tema do TCC:
 Criação de portal de notícias
