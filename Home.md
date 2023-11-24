@@ -40,6 +40,7 @@ Criação de portal de notícias
 * kamban:https://trello.com/invite/b/xJQrW6fJ/ATTI76127981d1e0401a9b3e66f341048c67820ECDF2/18-05-23
 * link doc: https://docs.google.com/document/d/1xNX2hkKB0NctYgUcCbpeFpOi6y62VAHi/edit?usp=drivesdk&ouid=109716311863196939572&rtpof=true&sd=true
 * link site: https://taimicknewsnow.wordpress.com
+* Apresentação: https://docs.google.com/presentation/d/1viNxPmZWMzzABT2hrVAIuw6XLEkTu0AM/edit?usp=drivesdk&ouid=109742090172948897731&rtpof=true&sd=true
 
 
 ## Grupo 3: mililitros
